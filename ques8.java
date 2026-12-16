@@ -29,6 +29,7 @@ public class ques8 {
             head.next=remove(head.next, target);
             return head;     
     }
+    
     public static void main(String[] args) {
         Node head = create(1, 10);
         Node temp=remove(head, 6);
